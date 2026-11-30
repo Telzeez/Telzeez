@@ -26,7 +26,9 @@
 </td>
 <td width="50%" valign="middle" align="center">
 
-<img src="ascii-art-1791666209907.png" alt="ASCII portrait of Abdlazeez Olasunkanmi" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Telzeez&show_icons=true&ring_color=2dd4bf&bg_color=0f172a&title_color=2dd4bf&text_color=cbd5e1&icon_color=38bdf8&border_color=1e293b&hide_rank=false" alt="GitHub Stats" width="100%"/>
+<br/>
+<img src="https://streak-stats.demolab.com?user=Telzeez&background=0F172A&stroke=1E293B&ring=2DD4BF&fire=38BDF8&currStreakLabel=2DD4BF&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub streak" width="100%"/>
 
 </td>
 </tr>
@@ -34,45 +36,35 @@
 
 <h2 align="center">🛠️ Core Tech Stack</h2>
 
-<table width="100%">
-<tr>
-<td width="33%" align="center" valign="top">
-<b>Frontend</b><br/><br/>
-<img src="https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/><br/>
-<img src="https://img.shields.io/badge/Next.js-0f172a?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/><br/>
-<img src="https://img.shields.io/badge/TypeScript-0f172a?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript"/><br/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-0f172a?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS"/>
-</td>
-<td width="34%" align="center" valign="top">
-<b>Backend</b><br/><br/>
-<img src="https://img.shields.io/badge/Node.js-0f172a?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js"/><br/>
-<img src="https://img.shields.io/badge/NestJS-0f172a?style=for-the-badge&logo=nestjs&logoColor=E0234E" alt="NestJS"/><br/>
-<img src="https://img.shields.io/badge/REST_APIs-0f172a?style=for-the-badge&logo=postman&logoColor=FF6C37" alt="REST APIs"/><br/>
-<img src="https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/>
-</td>
-<td width="33%" align="center" valign="top">
-<b>DevOps &amp; Database</b><br/><br/>
-<img src="https://img.shields.io/badge/PostgreSQL-0f172a?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/><br/>
-<img src="https://img.shields.io/badge/Docker-0f172a?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker"/><br/>
-<img src="https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/><br/>
-<img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/><br/>
-<img src="https://img.shields.io/badge/Vercel-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
-</td>
-</tr>
-</table>
+<div align="center">
 
-<h2 align="center">📊 GitHub Stats</h2>
+<b>Frontend</b><br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind&theme=dark" alt="Frontend stack"/>
+<br/><br/>
+<b>Backend</b><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,python,postman&theme=dark" alt="Backend stack"/>
+<br/><br/>
+<b>DevOps &amp; Database</b><br/>
+<img src="https://skillicons.dev/icons?i=postgres,docker,git,github,vercel&theme=dark" alt="DevOps and database stack"/>
 
-<table width="100%">
-<tr>
-<td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api?username=Telzeez&show_icons=true&ring_color=2dd4bf&bg_color=0f172a&title_color=2dd4bf&text_color=cbd5e1&icon_color=38bdf8&border_color=1e293b" alt="GitHub Stats" width="100%"/></td>
-<td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Telzeez&layout=compact&bg_color=0f172a&title_color=2dd4bf&text_color=cbd5e1&icon_color=38bdf8&border_color=1e293b" alt="Top Languages" width="100%"/></td>
-</tr>
-</table>
+</div>
 
-<img src="https://streak-stats.demolab.com?user=Telzeez&background=0F172A&stroke=1E293B&ring=2DD4BF&fire=38BDF8&currStreakLabel=2DD4BF&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub streak" width="100%"/>
+<h2 align="center">📊 Activity &amp; Languages</h2>
+
+<div align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Telzeez&layout=compact&bg_color=0f172a&title_color=2dd4bf&text_color=cbd5e1&icon_color=38bdf8&border_color=1e293b" alt="Top Languages" width="50%"/></div>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Telzeez&bg_color=0f172a&color=2dd4bf&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="Activity graph" width="100%"/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Telzeez&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies" width="100%"/>
 
 <img src="https://ghchart.rshah.org/2dd4bf/Telzeez" alt="Contribution chart" width="100%"/>
+
+<h2 align="center">🧩 Problem Solving</h2>
+
+<div align="center">
+<a href="https://leetcode.com/u/Telzeez"><img src="https://leetcard.jacoblin.cool/Telzeez?theme=dark&ext=heatmap" alt="LeetCode stats" height="220"/></a>
+<a href="https://www.codewars.com/users/Telzeez"><img src="https://github.r2v.ch/codewars?user=Telzeez&theme=dark&top_languages=true&stroke=%232dd4bf" alt="Codewars stats" height="220"/></a>
+</div>
 
 <h2>🚀 Featured Projects</h2>
 
