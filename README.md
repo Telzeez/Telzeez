@@ -109,7 +109,7 @@ Developing and documenting independent projects across frontend development, bac
 <h2 align="center">05 / GitHub Overview</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Telzeez&show_icons=true&include_all_commits=true&bg_color=0B1220&title_color=60A5FA&text_color=CBD5E1&icon_color=93C5FD&border_color=1E293B" alt="GitHub statistics" width="100%"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=Telzeez&show_icons=true&include_all_commits=true&bg_color=0B1220&title_color=60A5FA&text_color=CBD5E1&icon_color=93C5FD&border_color=1E293B" alt="GitHub statistics" width="100%"/>
   <br/><br/>
   <img src="https://streak-stats.demolab.com?user=Telzeez&background=0B1220&stroke=1E293B&ring=3B82F6&fire=60A5FA&currStreakLabel=93C5FD&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub contribution streak" width="100%"/>
 </div>
