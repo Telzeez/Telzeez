@@ -150,7 +150,7 @@ Developing and documenting independent projects across frontend development, bac
 
 ---
 
-<h2 align="center">08 / Connect</h2>
+<h2 align="center">09 / Connect</h2>
 
 <div align="center">
 
