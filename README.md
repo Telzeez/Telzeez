@@ -131,7 +131,7 @@ Developing and documenting independent projects across frontend development, bac
 <h2 align="center">07 / GitHub Achievements</h2>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Telzeez&theme=onestar&no-frame=true&no-bg=true&column=4&margin-w=8" alt="GitHub profile trophies" width="100%"/>
+  <img src="https://gitshine.com/trophy?username=Telzeez&theme=onestar&no-frame=true&no-bg=true&column=4&margin-w=8" alt="GitHub profile trophies" width="100%"/>
 </div>
 
 ---
