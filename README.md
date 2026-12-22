@@ -119,7 +119,7 @@ Developing and documenting independent projects across frontend development, bac
 <h2 align="center">06 / Activity & Languages</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Telzeez&layout=compact&langs_count=8&bg_color=0B1220&title_color=60A5FA&text_color=CBD5E1&border_color=1E293B" alt="Most used languages" width="100%"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Telzeez&layout=compact&langs_count=8&bg_color=0B1220&title_color=60A5FA&text_color=CBD5E1&border_color=1E293B" alt="Most used languages" width="100%"/>
   <br/><br/>
   <img src="https://github-act-graph.rodriaum.com/graph?username=Telzeez&bg_color=0b1220&color=93c5fd&line=3b82f6&point=ffffff&area=true&hide_border=true" alt="GitHub activity graph" width="100%"/>
   <br/><br/>
